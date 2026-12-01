@@ -7,7 +7,7 @@ A student project developed at **KR Mangalam University**.
 - Rahul Singh Bisht
 - Sanskriti Verma
 - Kavya Pandey
-- Anurudh
+- Anurudh Parmar
 - Harshit Rana
 
 ## Project overview
